@@ -1,9 +1,10 @@
 # Linux probe fixtures (real capture)
 
-Captured on 2026-12-13 from a Lima guest, not synthesized:
+Captured from an Ubuntu 24.04 aarch64 guest on an Apple Silicon host
+(macOS 15+, Lima virtual machine); the capture date and exact build numbers
+are intentionally omitted. The stdout below was copied byte-for-byte.
 
-- Host: Apple M3 (arm64), macOS 26
-- Guest: Ubuntu 24.04.5 LTS, kernel `6.8.0-147-generic`, aarch64
+- Guest: Ubuntu 24.04 LTS, kernel 6.8.x, aarch64
 - Commands (stdout copied byte-for-byte):
 
 ```sh

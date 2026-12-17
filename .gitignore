@@ -28,6 +28,12 @@ htmlcov/
 .venv/
 venv/
 
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
 # Desktop app build output
 *.app
 *.dmg

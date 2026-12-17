@@ -24,9 +24,9 @@ pip install .           # 需自带 packaging 依赖
 
 ```sh
 repocheck pypa/sampleproject
-repocheck https://github.com/kirito8/free-newapi --html "报告-$(date +%Y%m%d-%H%M%S).html"
+repocheck https://github.com/pallets/flask --html "报告-$(date +%Y%m%d-%H%M%S).html"
 repocheck pypa/sampleproject --strict   # 0 满足 / 1 不满足 / 3 无法判断，可用于 CI 门禁
-python3 -m unittest discover -s tests -v
+python3 -m pytest -q
 ```
 
 未安装时也可在本工具目录直接运行 `python3 -m repocheck`（需要 `packaging`，缺失时所有版本比较都会退化为「无法判断」；发布的 zipapp 已内置该依赖）。HTML 文件可以直接在浏览器打开，不加载脚本、字体或其他外部资源。报告与导出文件均不会覆盖同名文件，请换新文件名以保留历史检测记录。
