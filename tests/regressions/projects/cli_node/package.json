@@ -1,0 +1,1 @@
+{"name":"mycli","version":"1","engines":{"node":">=18"},"dependencies":{"commander":"^11.0.0"}}

@@ -1,0 +1,1 @@
+{"name":"mylib","version":"1","engines":{"node":">=16"},"dependencies":{"lodash":"^4.17.21"}}

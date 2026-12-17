@@ -1,0 +1,5 @@
+[project]
+name="mycli"
+version="1"
+requires-python=">=3.10"
+dependencies=["click>=8.0"]

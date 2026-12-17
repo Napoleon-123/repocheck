@@ -1,0 +1,142 @@
+{
+  "api_anthropic": {
+    "project_kind": "api_client",
+    "overall_label": "可运行（静态满足）",
+    "hard_gaps": 0,
+    "to_install_count": 1,
+    "note": "1 项对照；硬缺口：无"
+  },
+  "api_openai": {
+    "project_kind": "api_client",
+    "overall_label": "可运行（静态满足）",
+    "hard_gaps": 0,
+    "to_install_count": 1,
+    "note": "1 项对照；硬缺口：无"
+  },
+  "broken_manifest": {
+    "project_kind": "unrecognized",
+    "overall_label": "无法判断",
+    "hard_gaps": 0,
+    "to_install_count": 0,
+    "note": "1 项对照；硬缺口：无"
+  },
+  "cli_go": {
+    "project_kind": "cli",
+    "overall_label": "可运行（静态满足）",
+    "hard_gaps": 0,
+    "to_install_count": 1,
+    "note": "1 项对照；硬缺口：无"
+  },
+  "cli_node": {
+    "project_kind": "cli",
+    "overall_label": "可运行（静态满足）",
+    "hard_gaps": 0,
+    "to_install_count": 1,
+    "note": "1 项对照；硬缺口：无"
+  },
+  "cli_python": {
+    "project_kind": "cli",
+    "overall_label": "可运行（静态满足）",
+    "hard_gaps": 0,
+    "to_install_count": 1,
+    "note": "1 项对照；硬缺口：无"
+  },
+  "cli_rust": {
+    "project_kind": "cli",
+    "overall_label": "可运行（静态满足）",
+    "hard_gaps": 0,
+    "to_install_count": 1,
+    "note": "2 项对照；硬缺口：无"
+  },
+  "desktop_electron": {
+    "project_kind": "desktop",
+    "overall_label": "可运行（静态满足）",
+    "hard_gaps": 0,
+    "to_install_count": 1,
+    "note": "1 项对照；硬缺口：无"
+  },
+  "desktop_tauri": {
+    "project_kind": "desktop",
+    "overall_label": "无法判断",
+    "hard_gaps": 0,
+    "to_install_count": 1,
+    "note": "0 项对照；硬缺口：无"
+  },
+  "docs_only": {
+    "project_kind": "docs",
+    "overall_label": "无法判断",
+    "hard_gaps": 0,
+    "to_install_count": 0,
+    "note": "0 项对照；硬缺口：无"
+  },
+  "lib_go": {
+    "project_kind": "library",
+    "overall_label": "可运行（静态满足）",
+    "hard_gaps": 0,
+    "to_install_count": 0,
+    "note": "1 项对照；硬缺口：无"
+  },
+  "lib_node": {
+    "project_kind": "library",
+    "overall_label": "可运行（静态满足）",
+    "hard_gaps": 0,
+    "to_install_count": 1,
+    "note": "1 项对照；硬缺口：无"
+  },
+  "lib_python": {
+    "project_kind": "library",
+    "overall_label": "可运行（静态满足）",
+    "hard_gaps": 0,
+    "to_install_count": 1,
+    "note": "1 项对照；硬缺口：无"
+  },
+  "lib_rust": {
+    "project_kind": "library",
+    "overall_label": "可运行（静态满足）",
+    "hard_gaps": 0,
+    "to_install_count": 1,
+    "note": "3 项对照；硬缺口：无"
+  },
+  "llm_llamacpp": {
+    "project_kind": "llm_inference",
+    "overall_label": "无法判断",
+    "hard_gaps": 0,
+    "to_install_count": 1,
+    "note": "1 项对照；硬缺口：无"
+  },
+  "llm_train": {
+    "project_kind": "llm_training",
+    "overall_label": "可运行（静态满足）",
+    "hard_gaps": 0,
+    "to_install_count": 2,
+    "note": "1 项对照；硬缺口：无"
+  },
+  "llm_vllm": {
+    "project_kind": "llm_inference",
+    "overall_label": "可运行（静态满足）",
+    "hard_gaps": 0,
+    "to_install_count": 1,
+    "note": "1 项对照；硬缺口：无"
+  },
+  "multi_root": {
+    "project_kind": "unrecognized",
+    "overall_label": "可运行（静态满足）",
+    "hard_gaps": 0,
+    "to_install_count": 0,
+    "note": "2 项对照；硬缺口：无"
+  },
+  "server_fastapi": {
+    "project_kind": "server",
+    "overall_label": "可运行（静态满足）",
+    "hard_gaps": 0,
+    "to_install_count": 2,
+    "note": "1 项对照；硬缺口：无"
+  },
+  "server_node": {
+    "project_kind": "server",
+    "overall_label": "可运行（静态满足）",
+    "hard_gaps": 0,
+    "to_install_count": 1,
+    "note": "1 项对照；硬缺口：无"
+  }
+}

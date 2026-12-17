@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Build / packaging
+build/
+dist/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Local scratch (test scripts, venvs, wheels, screenshots)
+.tmp/
+.taste-skill/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Virtual environments / local scratch
+.venv/
+venv/
+
+# Desktop app build output
+*.app
+*.dmg

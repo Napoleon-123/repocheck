@@ -1,0 +1,75 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repocheck"
+description = "对照公开 GitHub 项目的运行要求与本机环境，不执行目标项目代码"
+readme = "README.md"
+requires-python = ">=3.11"
+dynamic = ["version"]
+dependencies = [
+    "packaging>=23.0",
+]
+license = {text = "MIT"}
+keywords = ["github", "compatibility", "requirements", "environment", "developer-tools"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+
+[project.urls]
+Homepage = "https://github.com/Napoleon-123/repocheck"
+Issues = "https://github.com/Napoleon-123/repocheck/issues"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "setuptools>=61.0",
+    "wheel>=0.40",
+    "ruff>=0.6",
+    "mypy>=1.10",
+]
+
+[project.scripts]
+repocheck = "repocheck.__main__:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "repocheck.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["repocheck*"]
+
+[tool.setuptools.package-data]
+repocheck = ["templates/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+# tests/regressions and tests/fixtures hold deliberately broken parser inputs;
+# ruff must not try to read them as code or TOML.
+extend-exclude = ["tests/regressions", "tests/fixtures"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "W"]
+
+[tool.mypy]
+python_version = "3.11"
+ignore_missing_imports = true
+
+# The manifest parsers normalize parsed JSON/TOML with the runtime-guarded
+# idiom `x.get(k) if isinstance(x.get(k), dict) else {}`. mypy cannot narrow
+# that ternary, so it flags members mypy itself cannot prove non-None even
+# though the isinstance guard makes them safe at runtime. Keep those codes
+# off for this module until the idiom is restructured; everything else
+# stays checked.
+[[tool.mypy.overrides]]
+module = "repocheck.detect.manifests"
+disable_error_code = ["union-attr", "operator", "index"]

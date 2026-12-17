@@ -1,0 +1,8 @@
+[package]
+name="mylib"
+version="0.1"
+edition="2021"
+rust-version="1.70"
+
+[dependencies]
+serde="1"
